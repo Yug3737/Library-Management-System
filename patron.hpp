@@ -1,7 +1,7 @@
 #ifndef PATRON_HPP
 #define PATRON_HPP
 
-#include "Book.hpp"
+#include "book.hpp"
 
 #include <vector>
 #include <ctime>
@@ -25,6 +25,8 @@ class Patron{
         void returnBook(Book book);
         // returns true if the book can be borrowed ie. is within maximum renewal limit, else false 
         bool renewBook(Book book);
+
+        void operator==(Patron rhs);
 
         void payLateFine(double amount){fineAmount -= amount;}
         void clearFineAmount(){ fineAmount = 0; }

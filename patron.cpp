@@ -7,12 +7,20 @@ bool Patron::borrowBook(Book book){
 }
 
 void Patron::returnBook(Book book){
-
+    std::chrono::
 }
 
 bool Patron::renewBook(Book book){
 
 }
 
+bool Patron::operator==(Patron rhs){
+    bool samePatron =   name == rhs.name &&
+                        email == rhs.email &&
+                        phoneNumber == rhs.phoneNumber &&
+                        fineAmount == rhs.fineAmount &&
+                        borrowedBooks == rhs.borrowedBooks;
+    return samePatron;
+}
 
 
